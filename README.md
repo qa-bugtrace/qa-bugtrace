@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Salomi
 
-<!--
-**qa-bugtrace/qa-bugtrace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Tester / Manual Tester.
 
-Here are some ideas to get you started:
+I am currently learning Software Testing and building real-world testing projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+• Manual Testing  
+• Test Case Writing  
+• Bug Reporting  
+• SDLC & STLC  
+• Functional Testing  
+• Regression Testing  
+
+## Tools
+
+• Excel  
+• Jira 
+• GitHub  
+
+## Projects
+
+1. Ecommerce Website Manual Testing
+2. Social Media Website Manual Testing
+
+These projects include:
+- Requirements
+- Test Plan
+- Test Cases
+- Test Execution
+- Bug Report
+- RTM (Requirement Traceability Matrix)
+
+## Goal
+
+To start my career as a **Manual Test Engineer** and contribute to software quality.
